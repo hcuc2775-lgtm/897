@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+	<meta charset="UTF-8">
+	<title>إضافة تطبيق</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script src="myFunctions.js"></script>
+</head>
+
+<body>
+	<div class="site-layout">
+		<aside class="sidebar" id="siteSidebar">
+			<div class="sidebar-header">
+				<h2 class="logo">القائمة</h2>
+				<button class="close-btn" id="sidebarClose" aria-label="إغلاق القائمة">✕</button>
+			</div>
+			<nav class="sidebar-nav">
+				<a href="Index.html">الرئيسية</a>
+				<a href="apps.html">التطبيقات</a>
+				<a href="add_app.html" class="active">إضافة تطبيق</a>
+				<a href="AboutUs.html">عن المشروع</a>
+			</nav>
+		</aside>
+
+		<div class="content">
+			<header class="page-header">
+				<button id="sidebarToggle" class="hamburger" aria-label="قائمة التنقل">☰</button>
+				<h1>إضافة تطبيق جديد</h1>
+			</header>
+
+			<main>
+				<div class="card">
+					<form id="formAdd">
+						<div class="form-grid">
+							<div>
+								<label for="name">اسم التطبيق</label>
+								<input type="text" id="name" name="name" required>
+							</div>
+							<div>
+								<label for="company">الشركة المطورة</label>
+								<input type="text" id="company" name="company" required>
+							</div>
+							<div>
+								<label for="site">الموقع الإلكتروني</label>
+								<input type="url" id="site" name="site" required>
+							</div>
+							<div>
+								<label for="field">مجال الاستخدام</label>
+								<select id="field" name="field">
+									<option value="روبوتات">روبوتات</option>
+									<option value="تعليم">تعليم</option>
+									<option value="تجارة الكترونية">تجارة الكترونية</option>
+								</select>
+							</div>
+						</div>
+
+						<label for="free">مجاني أم لا</label>
+						<select id="free" name="free">
+							<option value="مجاني">مجاني</option>
+							<option value="غير مجاني">غير مجاني</option>
+						</select>
+
+						<label for="desc">شرح مختصر</label>
+						<textarea id="desc" name="desc" rows="4"></textarea>
+
+						<div class="actions">
+							<button type="submit">إرسال</button>
+							<button type="reset" class="secondary">إعادة</button>
+						</div>
+					</form>
+				</div>
+				<div class="preview-overlay" id="previewOverlay">
+					<div class="preview-panel" id="previewPanel" role="dialog" aria-modal="true"
+						aria-labelledby="previewTitle">
+						<h3 id="previewTitle">معاينة الإرسال</h3>
+						<div id="previewContent">
+						</div>
+						<div class="preview-actions">
+							<button id="confirmSubmit">تأكيد وإرسال</button>
+							<button id="editSubmit" class="secondary">تعديل</button>
+						</div>
+					</div>
+				</div>
+			</main>
+		</div>
+	</div>
+</body>
+
+</html>

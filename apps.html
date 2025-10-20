@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>قائمة التطبيقات</title> 
+    <link rel="stylesheet" href="style.css"> 
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="myFunctions.js"></script>
+</head>
+
+<body>
+    <div class="site-layout">
+        <aside class="sidebar" id="siteSidebar">
+            <div class="sidebar-header">
+                <h2>القائمة</h2>
+                <button class="close-btn" id="sidebarClose" aria-label="إغلاق القائمة">✕</button>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="Index.html">الرئيسية</a>
+                <a href="apps.html" class="active">التطبيقات</a>
+                <a href="add_app.html">إضافة تطبيق</a>
+                <a href="AboutUs.html">عن المشروع</a>
+            </nav>
+        </aside>
+
+        <div class="content">
+            <header class="page-header">
+                <button id="sidebarToggle" class="hamburger" aria-label="قائمة التنقل">☰</button>
+                <h1>قائمة تطبيقات الذكاء الاصطناعي</h1>
+            </header>
+            <main>
+                <table id="appsTable">
+                    <thead>
+                        <tr>
+                            <th>اسم التطبيق</th>
+                            <th>الشركة</th>
+                            <th>المجال</th>
+                            <th>مجاني/غير مجاني</th>
+                            <th>تفاصيل</th>
+                        </tr>
+                    </thead>
+                    <tbody id="appsBody"></tbody>
+                </table>
+                <div class="actions">
+                    <button onclick="window.location.href='add_app.html'">إضافة تطبيق جديد</button>
+                </div>
+            </main>
+        </div> <!-- /.content -->
+    </div> <!-- /.site-layout -->
+</body>
+
+</html>
